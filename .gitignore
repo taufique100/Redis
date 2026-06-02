@@ -28,7 +28,7 @@ coverage/
 Thumbs.db
 
 # Docker override
-docker-compose.override.yml
+# docker-compose.override.yml
 
 # Redis persistence
 dump.rdb
